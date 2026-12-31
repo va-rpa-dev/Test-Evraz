@@ -48,7 +48,7 @@ flowchart LR
 | `Исключения` | пути и имена файлов логов: `BusinessExPath`, `SystemExPath`, `SuccessExPath`, `MainExPath` |
 | `Логи` | тексты сообщений журнала робота |
 | `Сообщения` | шаблоны записей логов с плейсхолдерами `{1}…{4}` |
-#
+
 | Параметр (лист «Параметры») | Кому | Значение |
 |---|---|---|
 | `mainFolder` | Web, Excel | корневая папка проекта: внутри папки шахт с отчётами |
@@ -58,7 +58,7 @@ flowchart LR
 | `chromeUserDataPath`, `profileDir` | Web | профиль Chrome: `<...>\UserData` и `Default` |
 | `downloadPath`, `nameDownloadsFolder` | Web | каталог загрузок и подпапка робота (`Downloads_RPA`) |
 | `listProcesses` | Web, Excel | процессы, закрываемые роботом: `chrome` / `excel` |
-#
+
 | Данные | Формат |
 |---|---|
 | Справочники | `Справочники.xlsx`: лист «Шахты» (`Шахта`, `ИНН`), лист «Марка» (`Марка`) |
